@@ -1,2 +1,8 @@
-# semester-1
-Week by week content for semester of COMP1850: lecture notes, in-class tasks, worksheets
+# `About Eric`
+*Hobbies*
+========== 
+* Piano
+* Badminton
+
+A2 header
+--------

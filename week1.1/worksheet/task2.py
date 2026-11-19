@@ -1,11 +1,17 @@
 """
 Portfolio Task - Week 1
 By submitting this code you are declaring that all work in this file, other than any provided template code, was written and developed by you independently.
-Name: 
+Name: Eric Mathews
 """
 
 name = input("What is your name? ")
-print(f"Welcome to LeedsBank's savings calculator {name}!")
+print(f"Welcome to LeedsBank's savings calculator {name}! ")
+try:
+    saving= int(input("How much are you saving per month? "))
+    print(f"Annually you save {12*saving}")
+    print(f"The total you have is {(12*saving*1.008):.2f}")
+except:
+    print("invalid amount (integers only)")
 
 # Ask the user to input an amount they want to save every month - this should be an integer.
 # Validate that they have entered an integer.

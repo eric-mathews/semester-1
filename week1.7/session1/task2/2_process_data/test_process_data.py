@@ -13,16 +13,24 @@ from process_data import process_data
 def test_empty_list():
     # complete the implementation for
     # testing an empty list
+    assert process_data( [] ) == None
     
     
 def test_one_int_list():
     # complete the implementation for 
     # testing a list with a single integer
+    assert process_data([0])==3
+    assert process_data([-1])==-1
+    assert process_data([10])==10
 
 
 def test_multiple_int_list():
     # complete the implementation for
     # testing a list with multiple integers
+    assert process_data([0,1,2,3])==6
+    assert process_data([5,-1,3])==3
+    assert process_data([-16,8,4])==12
+    
 
     
     

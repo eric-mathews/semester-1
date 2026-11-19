@@ -13,6 +13,8 @@
 
 4. Finally, add a comment to the file explaining what you think is
    happening here.
+   
+   Using 'random.seed()' ensures that the random numbers produced in the test are always the same therefore making test cases reproducible for others.
 
 ## `random_numbers.py`
 

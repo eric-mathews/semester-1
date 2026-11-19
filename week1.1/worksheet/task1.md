@@ -11,15 +11,15 @@ You can complete this task on the worksheet pdf if you prefer.
 |     Command                 |     Explanation    |
 |-----------------------------|--------------------|
 |     pwd                     | shows the current location of the terminal |
-|     ls                      | |
-|     cd directory_name       | |
-|     cd ..                   | |
-|     cd -                    | |
-|     mkdir directory_name    | |
-|     touch filename          | |
-|     git status              | |
-|     git add -A              | |
-|     git commit -m ""        | |
-|     git push                | |
-|     git pull                | |
+|     ls                      | lists everything in current directory|
+|     cd directory_name       | moves into named directory|
+|     cd ..                   | moves into directory one level above|
+|     cd -                    | moves into directory one level below|
+|     mkdir directory_name    | creates an empty named directory|
+|     touch filename          | creates named file in current directory|
+|     git status              | informs current changes of current working directory|
+|     git add -A              | states your chamges where -A means all changes|
+|     git commit -m ""        | Bundles changes into on commit,creating a save point for future.|
+|     git push                | Sends changes back to git server|
+|     git pull                | Fetches most up to date changes from git server.|
 

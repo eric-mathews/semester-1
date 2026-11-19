@@ -79,4 +79,4 @@ has a method `today()` which you can call to get today's date as a
 `date` object.
 
 
-[dt]: https://docs.python.org/3/library/datetime.html#date-objects
+[dt]: https://docs.python.org/3/lirary/datetime.html#date-objects

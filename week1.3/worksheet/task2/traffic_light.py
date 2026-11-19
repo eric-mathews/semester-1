@@ -5,13 +5,20 @@ Name:
 """
 
 states = { "red":4, "red_amber":3, "green":5, "amber":3 }
-
 systime = 0
 maxtime = int(input())  # read an integer number of steps (>0)
-
 state = "red"
-
-print(f"Time {systime:03} State {state}")
+for i in range(0,maxtime+1): 
+    systime= i % 15 #15 from sum of states
+    if systime<4:
+        state="red"
+    elif systime<7:
+        state="red_amber"
+    elif systime<12:
+        state="green"
+    else:
+        state="amber"
+    print(f"Time {i:03} State {state}")
 
 # Simulate the traffic light system up to time=maxtime in 1-second steps
 

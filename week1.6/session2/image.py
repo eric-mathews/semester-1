@@ -68,6 +68,7 @@ class Image:
 
         Any existing image data will be replaced.
         """
+        
         with open(filename) as imgfile:
             self._parse_magic_number(imgfile)
             self._parse_dimensions(imgfile)

@@ -36,6 +36,40 @@ class Shape:
 
         self.colour = colour
 
+class Circle(Shape):
+    """
+    Create a circle shape
+    """
+    def __init__(self, position, colour,radius):
+        """
+            intialize circle
+        """
+        super().__init__(position, colour)
+        self.set_position(position)
+        self.set_colour(colour)
+        self.set_radius(radius)
 
+
+    def set_radius(self,radius):
+        """
+            instantize the radius and error check
+        """
+        self.radius=radius
+        if  not (isinstance(radius,int) or isinstance(radius,float)):
+            raise TypeError
+        if radius<=0:
+            raise ValueError
+        
+    def __str__(self):
+        """
+            return object as string
+        """
+        return f"{self.colour} circle, radius {self.radius} at {self.position}"
+    def area(self):
+        """Calculate and return Area"""
+        return math.pi*(self.radius)^2
+    def perimeter(self):
+        """calc and return perimeter"""
+        return math.pi*2*self.radius
 # Implement your Circle class here
 # Make sure that it inherits properly from Shape!

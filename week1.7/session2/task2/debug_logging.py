@@ -16,10 +16,12 @@ def calculate_average(scores):
     total_assignments = len(scores)
     
     # add debug logging here
+    logger.info(f"{total_score} divided by {total_assignments}")
     
-    average = total_score // total_assignments
+    average = total_score / total_assignments # changed from total_score//total_assignment which is integer div
     
     # add a debug logging here
+    logger.info(f"average before rounding = {average}")
     
     return round(average,2)
 

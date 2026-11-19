@@ -7,7 +7,7 @@ class Money:
 
     def __init__(self, pounds, pence):
         """
-        Creates a Money object, given the number of pounds and pence.
+            Creates a Money object, given the number of pounds and pence.
         """
         if not isinstance(pounds, int):
             raise TypeError("pounds must be an integer")
