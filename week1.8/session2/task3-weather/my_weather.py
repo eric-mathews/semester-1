@@ -38,8 +38,20 @@ print(temp_data)
 df = pd.DataFrame(temp_data)
 
 # using matplotlib plot the 3 data sets: (tempmin,temp,tempmax) as line graphs
+'''
+convert all temperatures to degrees C
+'''
+cols=["tempmax","tempmin","temp"]
+df[cols]= (df[cols]-32)*5/9
 
 df.plot()
+
+
+'''
+added labels for both axis
+'''
+plt.xlabel("days")
+plt.ylabel("Temp/C")
 
 plt.show()
 
