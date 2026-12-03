@@ -1,4 +1,4 @@
-PRAGMA foreign_keys = ON;
+    PRAGMA foreign_keys = ON;
 
 CREATE TABLE customers (
     customer_id  INTEGER PRIMARY KEY,
