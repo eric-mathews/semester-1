@@ -2,7 +2,7 @@
 
 
 -- 1
-SELECT restaurant_id, r.name
+SELECT o.restaurant_id, r.name
 FROM orders o
 JOIN restaurants r
   ON o.restaurant_id = r.restaurant_id;
